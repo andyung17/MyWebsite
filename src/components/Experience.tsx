@@ -6,6 +6,18 @@ export default function Experience() {
 
     const experiences = [
         {
+            id: 'ciena',
+            role: 'Technical Solution Engineer',
+            company: 'Ciena',
+            location: 'Ottawa, ON',
+            date: 'Jan 2027 - Present',
+            duration: '4 Months',
+            type: 'Intern',
+            points: [
+            ],
+            tags: ['RAG', 'VectorDB']
+        },
+        {
             id: 'ford',
             role: 'Middleware Software Developer',
             company: 'Ford Motor Company',
