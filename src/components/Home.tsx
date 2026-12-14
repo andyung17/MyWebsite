@@ -128,7 +128,7 @@ export default function About() {
 
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div className="flex flex-wrap gap-2">
-                        {['Python', 'C++', 'React', 'PostgreSQL', 'Artificial Intelligence', 'Prisma', 'Masters Program'].map(skill => (
+                        {['Python', 'Artificial Intelligence', 'Azure', 'AWS' , "K8s" ,'Masters Program', 'React',].map(skill => (
                             <span
                                 key={skill}
                                 className="bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 px-3 py-1 rounded-full text-xs font-medium border border-slate-200 dark:border-slate-700 shadow-2xs hover:border-blue-300 dark:hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-200"
